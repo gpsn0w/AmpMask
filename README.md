@@ -28,7 +28,9 @@ Plays mp3, wma, wav, m4a, aac, flac and ogg, plus m3u, pls and wpl playlists. Ri
 
 ## What works in a skin
 
-Version 2 was tried automatically on the 175 skins of the public skins archive, every button and then 1500 random clicks each, without a crash: Pulsar, Xbox, Windows XP Media Center Edition, Kenwood, Ice, Headspace, Alienware Darkstar, 9 Series, Halo 2, World of Warcraft and the rest. They belong to their authors and are not part of this download. *Get more themes* in the theme picker opens the [skins archive](https://archive.org/details/windowsmediaplayerskinscollection).
+Version 2 was tried automatically on the 175 skins of the public skins archive, every button and then 1500 random clicks each, without a crash: Pulsar, Xbox, Windows XP Media Center Edition, Kenwood, Ice, Headspace, Alienware Darkstar, 9 Series, Halo 2, World of Warcraft and the rest. They belong to their authors and are not part of this download.
+
+*Get more themes...* in the theme picker lists 169 skins kept by the [Internet Archive](https://archive.org/details/windowsmediaplayerskinscollection) with their pictures. Click one and it is downloaded, checked and put on. The player goes online only when you open that list.
 
 Views and sub-views, mapped button groups, sticky and radio buttons, sliders, custom (filmstrip) sliders, scrolling text, playlist, visualizations, the 10-band equalizer, animations, saved preferences, `wmpprop:` / `wmpenabled:` bindings and JScript.
 
@@ -46,7 +48,7 @@ A `.wmz` is a ZIP with a `.wms` (XML), images and `.js`. Start from Microsoft's 
 
 Малък player за Windows, който носи скинове от Windows Media Player (`.wmz`). Слагаш тема, пускаш музика и това е. Бутоните на самата тема управляват player-а.
 
-[Свали AmpMask.exe](https://github.com/gpsn0w/AmpMask/releases/latest/download/AmpMask.exe), отвори го, пусни `.wmz` и музика върху него. Няма инсталация. Още теми има от бутона *Още теми...*. Ако SmartScreen предупреди, избери *More info → Run anyway*: файлът не е подписан.
+[Свали AmpMask.exe](https://github.com/gpsn0w/AmpMask/releases/latest/download/AmpMask.exe), отвори го, пусни `.wmz` и музика върху него. Няма инсталация. Бутонът *Още теми...* показва 169 теми от archive.org: цъкаш една и тя се сваля и слага сама. Ако SmartScreen предупреди, избери *More info → Run anyway*: файлът не е подписан.
 
 Безплатен за ползване. Програмата не може да се копира, преправя, качва другаде или продава без разрешение.
 
