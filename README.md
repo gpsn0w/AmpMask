@@ -28,9 +28,9 @@ Plays mp3, wma, wav, m4a, aac, flac and ogg, plus m3u, pls and wpl playlists. Ri
 
 ## What works in a skin
 
-Version 2 was tried automatically on the 175 skins of the public skins archive, every button and then 1500 random clicks each, without a crash: Pulsar, Xbox, Windows XP Media Center Edition, Kenwood, Ice, Headspace, Alienware Darkstar, 9 Series, Halo 2, World of Warcraft and the rest. They belong to their authors and are not part of this download.
+Every release is tried on all 175 skins of the Windows Media Player Skins Collection, every button and then 1500 random clicks each, without a crash: Pulsar, Xbox, Windows XP Media Center Edition, Kenwood, Ice, Headspace, Alienware Darkstar, 9 Series, Halo 2, World of Warcraft and the rest. **[Download them all in one zip](https://github.com/gpsn0w/AmpMask/releases/download/themes/windowsmediaplayerskinscollection.zip)**. They belong to their authors; see [THEMES.md](THEMES.md) for where they come from.
 
-*Get more themes...* in the theme picker lists 169 skins kept by the [Internet Archive](https://archive.org/details/windowsmediaplayerskinscollection) with their pictures. Click one and it is downloaded, checked and put on. The player goes online only when you open that list.
+*Get more themes...* in the theme picker lists the skins of the [WMP Skins Archive](https://wmpskinsarchive.neocities.org/) with their pictures and a search box. Click one and it is downloaded from the Internet Archive, checked and put on. The player goes online only when you open that list.
 
 Views and sub-views, mapped button groups, sticky and radio buttons, sliders, custom (filmstrip) sliders, scrolling text, playlist, visualizations, the 10-band equalizer, animations, saved preferences, `wmpprop:` / `wmpenabled:` bindings and JScript.
 
